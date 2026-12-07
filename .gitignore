@@ -11,6 +11,13 @@ __pycache__/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
+# Local environment and runtime output
+.env
+.env.*
+!.env.example
+*.log
+dashboard/modbus_data_log.csv
+
 # IDE / OS files
 .vscode/
 .idea/

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # ICS Intrusion Detection System
 
 This project is a **minimal Industrial Control System (ICS) simulation** designed to detect anomalies in Modbus/TCP traffic in real time.
@@ -66,6 +65,3 @@ A **Streamlit dashboard** visualizes detection results live and highlights suspi
 * Thresholds may be tuned for different datasets.
 
 ---
-=======
-# ICS_Intrusion_Detection_System-
->>>>>>> 8fa85cebac240693913d1e693640daab0c99ce2e
